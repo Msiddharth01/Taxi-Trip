@@ -132,8 +132,6 @@ Created rich domain-specific features from raw timestamps and coordinates:
 | Model Stage | Validation Metric | Score / Value | Notes |
 | :--- | :--- | :--- | :--- |
 | **Tuned XGBoost (Local CV)** | Best CV Score | **0.30599** | Significant error reduction via RandomizedSearchCV |
-| **Official Kaggle Score** | Leaderboard RMSLE | **0.44066** | Official final score (Private: 0.44066 / Public: 0.44044) |
-
 
 ### Feature Importance Insights
 Tree-based feature importance analysis revealed that **geographical distance (Manhattan/Haversine distance)** and **temporal indicators (pickup hour / day of week)** are the most dominant predictors of NYC taxi trip durations.
